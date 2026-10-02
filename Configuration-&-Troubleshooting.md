@@ -23,7 +23,7 @@ You can open this folder at any time by right-clicking the tray icon and selecti
 
 ```ini
 [Settings]
-# Automatically brings Overwatch 2 to the front when a match is found (true/false)
+# Automatically brings Overwatch to the front when a match is found (true/false)
 auto_focus = true
 
 # Pauses background media (Spotify, YouTube, VLC) before focusing the game (true/false)
@@ -52,7 +52,7 @@ directory = custom_templates
 ## 3. Troubleshooting & FAQ
 
 ### ❓ "The tray icon stays gray or won't detect the game"
-1. **Ensure Overwatch 2 is running:** The game must be running and the main menu or queue must be open.
+1. **Ensure Overwatch is running:** The game must be running and the main menu or queue must be open.
 2. **Check Display Mode:** The game **MUST** be in **Borderless Windowed** or **Windowed** mode. Fullscreen exclusive or minimizing to the taskbar will freeze Windows DWM frame updates.
 3. **Target Window Selection:** In the tray menu, check **Select Target Window** and ensure it's locked onto the active `Overwatch` window.
 

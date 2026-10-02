@@ -34,7 +34,7 @@ The detection engine uses a simple, intuitive naming rule:
 ## 3. Image Masking Rules & Creation Guide
 
 ### Why Masking is Necessary
-In Overwatch 2, UI elements (like the "GAME FOUND!" banner or queue timers) appear over 3D animated menus, character models, particles, and dynamic lighting. A standard image comparison would fail 99% of the time because the background is constantly in motion.
+In Overwatch, UI elements (like the "GAME FOUND!" banner or queue timers) appear over 3D animated menus, character models, particles, and dynamic lighting. A standard image comparison would fail 99% of the time because the background is constantly in motion.
 
 With **Masked Template Matching**, the scanner automatically treats pure black (`RGB [0, 0, 0]`) as **completely transparent**, ignoring the animated background entirely and only matching the solid UI graphics, borders, and text.
 
